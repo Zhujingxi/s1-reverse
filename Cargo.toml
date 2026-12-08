@@ -1,0 +1,35 @@
+[package]
+name = "bambu-s1"
+version = "0.1.0"
+edition = "2021"
+description = "Pure-Rust SDK, protocol codec, and immediate-mode GUI (egui) for direct Bambu Lab S1 3D scanner control and raw data readout"
+
+[lib]
+name = "bambu_s1"
+path = "src/lib.rs"
+
+[[bin]]
+name = "s1-probe"
+path = "src/bin/s1_probe.rs"
+
+[[bin]]
+name = "s1-gui"
+path = "src/bin/s1_gui.rs"
+required-features = ["gui"]
+
+[features]
+default = ["gui"]
+# The egui viewer. Headless SDK users: `default-features = false`.
+gui = ["dep:eframe", "dep:egui"]
+
+[dependencies]
+nusb = "0.1"
+futures-lite = "2.3"
+async-channel = "2.5"
+eframe = { version = "0.31", optional = true }
+egui = { version = "0.31", optional = true }
+zune-jpeg = "0.4"
+ruzstd = "0.7"
+anyhow = "1.0"
+sqlite-read = "0.1"
+tempfile = "3"

@@ -1,0 +1,7 @@
+target/
+*.bin
+*.pgm
+*.ppm
+*.xml
+*.db
+imgui.ini
