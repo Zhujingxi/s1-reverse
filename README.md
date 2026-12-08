@@ -1,5 +1,3 @@
-<img src="assets/icon.svg" width="64" height="64" alt="">
-
 # Bambu Lab S1 USB SDK
 
 Direct USB SuperSpeed control and sensor capture for the Bambu Lab S1 (`39ed:0004`). The Rust SDK, `s1-probe`, and `s1-gui` run without the Windows application or its DLLs. The GUI provides three live camera views, scan and illumination presets, IMU telemetry, a raw wire inspector, calibration summaries, register access, snapshots, and stream recording.
